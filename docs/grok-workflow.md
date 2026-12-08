@@ -19,6 +19,16 @@ How Grok is used in this project — what is planned, what was actually tried, a
 | Grok API | Only if genuinely needed — no API use planned for Ep. 1 |
 | Grok Bot | Roadmap — not for Ep. 1 |
 
+## Why Grok is load-bearing in this workflow
+
+This is not "AI tools" in the abstract — specific Grok products sit on the critical path of every episode:
+
+- **Imagine** — an animated channel is image-hungry: storyboard frames and background plates for every segment, every episode. Iteration volume is exactly what a subscription usage pool is for.
+- **Chat + API** — three language versions of every script. Terminology consistency across ZH/EN/FR (see the glossary) is a repeatable, checkable workload, not a one-off chat.
+- **Voice** — narration drafts in three languages for timing, before final recording.
+- **Build** — scripts and subtitles live in this repo as Markdown/.srt; diff-reviewed editing against `AGENTS.md` rules is the daily workflow.
+- **Bot (roadmap)** — a persistent agent fits the weekly standards-and-product radar (ISO / VDA 5050 updates, new robot launches) that feeds topic selection.
+
 ## Prompt templates
 
 ### 1. Script drafting
