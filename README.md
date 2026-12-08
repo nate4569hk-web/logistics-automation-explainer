@@ -2,6 +2,9 @@
 
 Animated explainer videos on warehouse robotics and humanoid robots — built in public with AI.
 
+![Episode 1 storyboard — the blocked-aisle hook](episodes/ep01-assets/frame-01-hook.webp)
+*Episode 1 storyboard frame (draft) — same aisle, one fallen pallet: the AGV waits, the AMR re-routes.*
+
 ## What this is
 A trilingual (ZH / EN / FR) educational video project explaining logistics automation for warehouse operators, integrators and vendors: AMR vs AGV, goods-to-person systems, climbing robots (HaiPick-style), humanoid robots in logistics, sortation and fleet sizing — with fully self-made animation, no copyrighted footage.
 
@@ -35,8 +38,8 @@ Warehouse robotics is a small audience with outsized value:
 | --- | --- | --- |
 | 2026-12-08 | Repo, workflow & Ep. 1 outline | Done |
 | 2026-12-08 | AGENTS.md + Grok workflow + glossary | Done |
-| Dec 2026 | Ep. 1 script (ZH master, then EN/FR) | In progress |
-| Dec 2026 | Ep. 1 storyboard frames (incl. Grok Imagine test log) | Planned |
+| Dec 2026 | Ep. 1 script (ZH master, then EN/FR) | Done — 2026-12-08 |
+| Dec 2026 | Ep. 1 storyboard frames (incl. Grok Imagine test log) | Done — 2026-12-08 |
 | Jan 2027 | Ep. 1 teaser/full video on Bilibili + YouTube | Planned |
 
 Pre-launch. Workflow documented here so other domain experts (non-coders) can replicate an AI-assisted explainer pipeline for their own industry.
