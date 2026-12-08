@@ -14,7 +14,6 @@ Warehouse robotics is a small audience with outsized value:
 - **The viewers are decision-makers.** Warehouse operators, system integrators and vendors — the people who spec, buy and integrate robots. One integrator viewer is worth more than a thousand casual clicks.
 - **The content gap is real.** High-quality animated explainers on AMR/AGV barely exist in Chinese, and almost none are trilingual (ZH/EN/FR) for the European market this channel also serves.
 - **The technology wave is widening.** AMR fleets are maturing, and humanoid robots are moving from stage demos to warehouse pilots. Both need exactly what this channel does: neutral, technically-checked explanations of what the machines can and cannot do today.
-- **B2B economics, not view counts.** Revenue in this niche comes from vendor commissions, consulting leads and platform share — a small, professional audience monetises better than a large casual one.
 
 ## Production pipeline (AI-assisted, human-verified)
 1. Research — product manuals & standards first, web sources marked "to verify"
