@@ -31,7 +31,7 @@ Warehouse robotics is a small audience with outsized value:
 2. How many robots does a warehouse need? Takt & fleet-size maths, with formulas
 3. Goods-to-person vs person-to-goods
 4. Climbing robots explained
-5. Humanoid robots in the warehouse — hype vs reality check
+5. Humanoid robots in the warehouse — hype vs reality check — teaser sample: [▶ watch (29s)](episodes/ep05-assets/ep05-teaser.mp4)
 
 ## Status & roadmap
 
