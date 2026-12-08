@@ -39,7 +39,7 @@ Warehouse robotics is a small audience with outsized value:
 | 2026-12-08 | Repo, workflow & Ep. 1 outline | Done |
 | 2026-12-08 | AGENTS.md + Grok workflow + glossary | Done |
 | Dec 2026 | Ep. 1 script (ZH master, then EN/FR) | Done — 2026-12-08 |
-| Dec 2026 | Ep. 1 storyboard frames (incl. Grok Imagine test log) | Done — 2026-12-08 |
+| Dec 2026 | Ep. 1 storyboard frames (incl. Grok Imagine test log) | Done — 2026-12-08 (frames drafted with AI image tools; Grok Imagine test pending access) |
 | Jan 2027 | Ep. 1 teaser/full video on Bilibili + YouTube | Planned |
 
 Pre-launch. Workflow documented here so other domain experts (non-coders) can replicate an AI-assisted explainer pipeline for their own industry.
