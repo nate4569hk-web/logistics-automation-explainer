@@ -5,6 +5,7 @@ Animated explainer videos on warehouse robotics and humanoid robots — built in
 ![Episode 1 storyboard — the blocked-aisle hook](episodes/ep01-assets/frame-01-hook.webp)
 *Episode 1 storyboard frame (draft) — same aisle, one fallen pallet: the AGV waits, the AMR re-routes.*
 ▶ [Watch the 29-second Episode 1 teaser](episodes/ep01-assets/ep01-teaser.mp4) — animated storyboard sample (draft, no narration yet).
+**Quick links:** [Ep. 1 script — 中文](episodes/ep01-amr-vs-agv-script-zh.md) · [EN](episodes/ep01-amr-vs-agv-script-en.md) · [FR](episodes/ep01-amr-vs-agv-script-fr.md) · [Ep. 1 teaser ▶](episodes/ep01-assets/ep01-teaser.mp4) · [Humanoid picking teaser ▶](episodes/ep05-assets/ep05-teaser.mp4)
 
 ## What this is
 A trilingual (ZH / EN / FR) educational video project explaining logistics automation for warehouse operators, integrators and vendors: AMR vs AGV, goods-to-person systems, climbing robots (HaiPick-style), humanoid robots in logistics, sortation and fleet sizing — with fully self-made animation, no copyrighted footage.
