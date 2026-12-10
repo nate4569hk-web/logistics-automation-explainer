@@ -7,6 +7,10 @@ Animated explainer videos on warehouse robotics and humanoid robots — built in
 ▶ [Watch the 29-second Episode 1 teaser](episodes/ep01-assets/ep01-teaser.mp4) — animated storyboard sample (draft, no narration yet).
 **Quick links:** [Ep. 1 script — 中文](episodes/ep01-amr-vs-agv-script-zh.md) · [EN](episodes/ep01-amr-vs-agv-script-en.md) · [FR](episodes/ep01-amr-vs-agv-script-fr.md) · [Ep. 1 teaser ▶](episodes/ep01-assets/ep01-teaser.mp4) · [Humanoid picking teaser ▶](episodes/ep05-assets/ep05-teaser.mp4)
 
+**Production stills (EP01, rendered 2026-12-10):** [Shot 1 — FMR stops, AMR reroutes](episodes/ep01-assets/still-shot1-hook.jpg) · [Shot 3d — LiDAR SLAM scan](episodes/ep01-assets/still-shot3d-lidar.jpg) · [Production log](docs/production-log.md)
+
+   ![EP01 shot 1 still](episodes/ep01-assets/still-shot1-hook.jpg)
+
 ## What this is
 A trilingual (ZH / EN / FR) educational video project explaining logistics automation for warehouse operators, integrators and vendors: AMR vs AGV, goods-to-person systems, climbing robots (HaiPick-style), humanoid robots in logistics, sortation and fleet sizing — with fully self-made animation, no copyrighted footage.
 
@@ -41,7 +45,8 @@ Warehouse robotics is a small audience with outsized value:
 | 2026-12-08 | Repo, workflow & Ep. 1 outline | Done |
 | 2026-12-08 | AGENTS.md + Grok workflow + glossary | Done |
 | Dec 2026 | Ep. 1 script (ZH master, then EN/FR) | Done — 2026-12-08 |
-| Dec 2026 | Ep. 1 storyboard frames (incl. Grok Imagine test log) | Done — 2026-12-08 (storyboard draft; Episode 1 video in production) |
+| Dec 2026 | Ep. 1 storyboard frames | Done — 2026-12-08 (storyboard draft; Episode 1 video in production) |
+| 2026-12-10 | EP01 production shots 1–3 rendered and morphology-checked | In progress — shots 1–3 done |
 | Jan 2027 | Ep. 1 teaser/full video on Bilibili + YouTube | Planned |
 
 Pre-launch. Workflow documented here so other domain experts (non-coders) can replicate an AI-assisted explainer pipeline for their own industry.
