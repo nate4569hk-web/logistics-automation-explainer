@@ -2,6 +2,36 @@
 
 Dated notes on making the episodes — what worked, what didn't, and how each shot is checked. Editorial rule: every robot on screen must match how the real machine looks and moves. Shots that fail the morphology check are re-rendered or dropped, never published as-is.
 
+## 2026-12-13 — Pivot to shorts; single-robot shots hold up better
+
+- **Pivot:** the full EP01 cut is deprioritised while the FMR reference is
+  rebuilt (see 2026-12-11). Instead we are cutting short single-robot AMR
+  clips from verified shots.
+- **First short released:** a 13 s bilingual (ZH/EN subtitles) navigation
+  short — floor QR codes, then LiDAR SLAM
+  ([video](../episodes/ep01-assets/ep01-short-qr-lidar-2026-12-13.mp4),
+  [still](../episodes/ep01-assets/still-short-lidar-2026-12-13.jpg)).
+  Two frame-review catches were fixed before release: the LiDAR scan fan
+  originally emanated from under the top plate — the real sensor is the
+  black window at the centre of the front face, low on the body, so that
+  segment was re-rendered; and the floor QR stickers were drawn oversized —
+  real navigation codes are small stickers, roughly 12 cm square, so that
+  segment was re-rendered too.
+- **New single-robot takes:** a pallet-lift take (slides under the pallet,
+  top plate rises, load carried on its back) passed; an in-place-turn take
+  failed — the AMR drove straight instead of rotating — and was not
+  re-rendered. A separate turn test rotated in place with the centre held
+  and no sideways slide, but overshot to ~180°, so only the first ~90° is
+  usable in the edit.
+- **Scale lesson reinforced:** a still that looked right in isolation had
+  the AMR nearly as tall as the racking. Every frame now gets checked
+  against a rack beam / pallet anchor: a latent AMR is ~0.27 m tall, well
+  below the first beam level.
+
+**Lesson:** single-robot shots hold morphology, motion axis and scale far
+better than two-robot scenes. When a reference is under dispute, cut shorts
+from verified material instead of burning renders on the contested machine.
+
 ## 2026-12-11 — AMR redesign, motion physics, and a structure catch
 
 - **AMR redesign:** the white domed AMR was wrong — real latent AMRs are low,
