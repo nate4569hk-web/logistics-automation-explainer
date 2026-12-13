@@ -7,8 +7,8 @@ Dated notes on making the episodes — what worked, what didn't, and how each sh
 - **AMR redesign:** the white domed AMR was wrong — real latent AMRs are low,
   rounded slabs with nothing on top. Ours is now a debranded dark-graphite body
   modelled on real machines in that class: ~0.27 m tall, black split top plate,
-  one large side drive wheel, sensor window and e-stop on the front face, LiDAR
-  as a small disc under the top plate's front edge. No dome, no tower.
+  one large side drive wheel, LiDAR in the black sensor window at the centre
+  of the front face, e-stops either side. No dome, no tower, nothing on top.
 - **Motion physics written into the form cards:** a differential-drive AMR can
   only travel along its long axis or rotate in place — it never slides sideways.
   Obstacle avoidance is turn → drive → turn back. Relative scale is also locked:
